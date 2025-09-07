@@ -4,8 +4,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def home():
-    """Home page with company information and featured jobs"""
-    return "hello world"
+    return "hello world!!"
 
 if __name__ == '__main__':
     # Configure for Replit environment
