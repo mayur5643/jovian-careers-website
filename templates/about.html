@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}About - Jovian Careers{% endblock %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <h1 class="mb-4">About Jovian</h1>
+            
+            <div class="row mb-5">
+                <div class="col-md-6">
+                    <h3>Our Mission</h3>
+                    <p>At Jovian, we're democratizing access to quality tech education. We believe that everyone should have the opportunity to learn programming, data science, and other in-demand skills regardless of their background or location.</p>
+                </div>
+                <div class="col-md-6">
+                    <h3>Our Impact</h3>
+                    <p>We've helped thousands of students transition into tech careers through our comprehensive courses, practical projects, and supportive community.</p>
+                </div>
+            </div>
+
+            <h3>Why Work at Jovian?</h3>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">🚀 Growth Opportunities</h5>
+                            <p class="card-text">Join a fast-growing company where you can make a real impact and advance your career.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">🌍 Remote-First</h5>
+                            <p class="card-text">Work from anywhere with our flexible, remote-first culture and policies.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">📚 Learning Culture</h5>
+                            <p class="card-text">Continuous learning and development opportunities to keep your skills sharp.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">💰 Competitive Benefits</h5>
+                            <p class="card-text">Competitive compensation, equity, health benefits, and more.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="{{ url_for('jobs') }}" class="btn btn-primary btn-lg">View Open Positions</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
